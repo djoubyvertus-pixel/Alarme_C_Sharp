@@ -25,7 +25,7 @@ namespace AlarmWPF
         private Line seconds;
 
         // Initialization of AlarmSound
-        private SoundPlayer AlarmSound = new SoundPlayer("alarm.wav");
+        private SoundPlayer AlarmSound = new SoundPlayer("Z:\\tpihm5\\song\\alarm.wav");
 
         //Verify if the alarme is stopped with a value 1 turn off value 0 turn on
         int stop = 0;
