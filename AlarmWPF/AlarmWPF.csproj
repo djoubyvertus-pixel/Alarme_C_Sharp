@@ -7,4 +7,12 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="cadran-horloge-chiffres-arabes-style-1.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="cadran-horloge-chiffres-arabes-style-1.jpg" />
+  </ItemGroup>
+
 </Project>
