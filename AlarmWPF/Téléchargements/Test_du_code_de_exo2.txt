@@ -1,0 +1,41 @@
+Nom , Prénom : Vertus Djouby
+Classe : 1A
+
+
+Test:1
+Entrée : 4 4
+sortie 
+****
+****
+****
+****
+
+Test:2
+Entrée : 7 6
+sortie 
+*******
+*******
+*******
+*******
+*******
+*******
+
+Test:3
+Entrée : -5 7
+sortie 
+Erreur. Veuillez saisir un nombre strictement positif
+entrée : 2
+**
+**
+**
+**
+**
+**
+**
+
+
+
+
+
+
+
